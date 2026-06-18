@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# SQLite (test DB generated at runtime)
+*.db
+*.sqlite3
+
+# Docker volumes
+postgres_data/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
